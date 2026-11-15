@@ -1,6 +1,6 @@
 {
 	"name": "@pixlcore/xyext-mcp",
-	"version": "1.0.5",
+	"version": "1.0.6",
 	"description": "Connect AI assistants to xyOps with an HTTP MCP server.",
 	"author": "PixlCore <support@pixlcore.com>",
 	"homepage": "https://github.com/pixlcore/xyext-mcp",
@@ -19,10 +19,10 @@
 		"mcp"
 	],
 	"overrides": {
-		"basic-ftp": "6.2.1"
+		"basic-ftp": "6.2.6"
 	},
 	"dependencies": {
-		"@pixlcore/xycli": "^1.2.4"
+		"@pixlcore/xycli": "^1.2.6"
 	},
 	"publishConfig": {
 		"access": "public"
